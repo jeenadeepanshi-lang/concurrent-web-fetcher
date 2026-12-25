@@ -1,0 +1,37 @@
+Metadata-Version: 2.4
+Name: concurrent-web-fetcher
+Version: 0.1.0
+Summary: A typed concurrent web fetcher with retries and JSON output
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: aiohttp>=3.9
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: pytest-asyncio>=0.23; extra == "dev"
+Requires-Dist: mypy>=1.10; extra == "dev"
+Requires-Dist: ruff>=0.5; extra == "dev"
+
+# Concurrent Web Fetcher
+
+A Python command-line application that fetches multiple web pages concurrently,
+retries failed requests, and saves structured results in JSON format.
+
+## Features
+- Concurrent HTTP requests
+- Configurable retry attempts
+- Request timeouts
+- HTTP error handling
+- JSON output
+- Command-line interface
+- Automated tests
+- Python type annotations
+
+## Technologies
+- Python
+- asyncio
+- aiohttp
+- pytest
+- setuptools
+
+## Project Status
+Under development.
